@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <!-- Stone wall, ceiling beam and concrete floor -->
+  <rect width="480" height="300" fill="#202936"/>
+  <path d="M0 54h480M0 94h480M0 134h480M0 174h480M0 214h480M40 14v40M120 14v40M200 14v40M280 14v40M360 14v40M440 14v40M80 54v40M160 54v40M240 54v40M320 54v40M400 54v40M40 94v40M120 94v40M200 94v40M280 94v40M360 94v40M440 94v40M80 134v40M160 134v40M240 134v40M320 134v40M400 134v40M40 174v40M120 174v40M200 174v40M280 174v40M360 174v40M440 174v40" stroke="#2f3b4c" stroke-width="3"/>
+  <rect width="480" height="14" fill="#5f3b20"/>
+  <rect y="232" width="480" height="68" fill="#465162"/>
+  <path d="M0 232h480" stroke="#59667a" stroke-width="4"/>
+  <path d="M150 234l-22 66M330 234l14 66" stroke="#3b4555" stroke-width="3"/>
+
+  <g data-word="escalier">
+    <path d="M0 40h18v32h18v32h18v32h18v32h18v32h18v44H0z" fill="#7d7565"/>
+    <path d="M0 40h22M18 72h22M36 104h22M54 136h22M72 168h22M90 200h22" stroke="#b5ac97" stroke-width="7"/>
+  </g>
+
+  <g data-word="rayon-laser">
+    <path d="M250 180h196L300 70" fill="none" stroke="transparent" stroke-width="20"/>
+    <path class="laser" d="M250 180h196L300 70" fill="none" stroke="#ff3b4e" stroke-opacity=".35" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M250 180h196L300 70" fill="none" stroke="#ff5a69" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M250 180h196L300 70" fill="none" stroke="#ffe3e5" stroke-width="1.5" stroke-linejoin="round"/>
+  </g>
+
+  <g data-word="cible">
+    <circle cx="300" cy="70" r="36" fill="#fffaf0"/>
+    <circle cx="300" cy="70" r="28" fill="#c4553d"/>
+    <circle cx="300" cy="70" r="20" fill="#fffaf0"/>
+    <circle cx="300" cy="70" r="12" fill="#c4553d"/>
+    <path d="M300 56l3 10 10-4-6 8 9 6-11 0 1 11-6-9-7 8 2-11-11 0 9-6-6-8 10 4z" fill="#ffe27a"/>
+    <circle cx="300" cy="70" r="4" fill="#fff"/>
+  </g>
+
+  <g data-word="lunettes-de-protection">
+    <path d="M178 62v8" stroke="#b98b2f" stroke-width="6" stroke-linecap="round"/>
+    <path d="M146 100q0-32 32-32t32 32" fill="none" stroke="#c4553d" stroke-width="6"/>
+    <path d="M142 94h72a6 6 0 0 1 6 6v12a14 14 0 0 1-14 14h-14q-6 0-9-6-5-6-10 0-3 6-9 6h-14a14 14 0 0 1-14-14v-12a6 6 0 0 1 6-6z" fill="#ecc25b"/>
+    <path d="M147 101h24v9a10 10 0 0 1-10 10h-4a10 10 0 0 1-10-10zM185 101h24v9a10 10 0 0 1-10 10h-4a10 10 0 0 1-10-10z" fill="#4fbf8b"/>
+    <path d="M152 112l7-8M190 112l7-8" stroke="#d6f5e6" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <g data-word="canon-laser">
+    <path d="M160 212h36l16 46h-68z" fill="#6b7b90"/>
+    <path d="M182 212h14l16 46h-18z" fill="#58677b"/>
+    <rect x="136" y="254" width="84" height="10" rx="4" fill="#2b3543"/>
+    <circle cx="178" cy="204" r="18" fill="#8fa1b6"/>
+    <rect x="128" y="160" width="106" height="40" rx="14" fill="#dbe3ea"/>
+    <path d="M128 182h106v4a14 14 0 0 1-14 14h-78a14 14 0 0 1-14-14z" fill="#b4c1cd"/>
+    <path d="M176 154v52M192 154v52M208 154v52" stroke="#e4674a" stroke-width="8" stroke-linecap="round"/>
+    <path d="M234 168h12l6 6v12l-6 6h-12z" fill="#ecc25b"/>
+    <circle cx="149" cy="176" r="7" fill="#ff5a69"/>
+    <circle cx="178" cy="204" r="6" fill="#465162"/>
+  </g>
+
+  <g data-word="bouton">
+    <path d="M310 212a21 17 0 0 1 42 0z" fill="#ff3b4e"/>
+    <path d="M319 205q4-6 11-6" fill="none" stroke="#ffb3ba" stroke-width="3" stroke-linecap="round"/>
+    <rect x="302" y="211" width="58" height="9" rx="3" fill="#dbe3ea"/>
+    <path d="M308 220h46v44h-46z" fill="#ecc25b"/>
+    <path d="M308 236l16-16h13l-29 29zM308 262l42-42h4v9l-35 35h-11zM332 264l22-22v13l-9 9z" fill="#24252d"/>
+  </g>
+
+  <g data-word="miroir">
+    <path d="M450 186v68" stroke="#8fa1b6" stroke-width="7" stroke-linecap="round"/>
+    <rect x="428" y="252" width="44" height="10" rx="4" fill="#2b3543"/>
+    <path d="M440 214l22-66" stroke="#b98b2f" stroke-width="14" stroke-linecap="round"/>
+    <path d="M436 212l21-64" stroke="#cfe9f0" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>

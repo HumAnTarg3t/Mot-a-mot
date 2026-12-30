@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <!-- Stone wall, ceiling beam and concrete floor -->
+  <rect width="480" height="300" fill="#202936"/>
+  <path d="M0 54h480M0 94h480M0 134h480M0 174h480M0 214h480M40 14v40M120 14v40M200 14v40M280 14v40M360 14v40M440 14v40M80 54v40M160 54v40M240 54v40M320 54v40M400 54v40M40 94v40M120 94v40M200 94v40M280 94v40M360 94v40M440 94v40M80 134v40M160 134v40M240 134v40M320 134v40M400 134v40M40 174v40M120 174v40M200 174v40M280 174v40M360 174v40M440 174v40" stroke="#2f3b4c" stroke-width="3"/>
+  <rect width="480" height="14" fill="#5f3b20"/>
+  <rect y="232" width="480" height="68" fill="#465162"/>
+  <path d="M0 232h480" stroke="#59667a" stroke-width="4"/>
+  <path d="M110 234l-14 66M390 234l22 66" stroke="#3b4555" stroke-width="3"/>
+
+  <g data-word="rayon-laser">
+    <path d="M240 66L206 276M240 66L290 280M240 66L480 38M240 66L404 172" fill="none" stroke="transparent" stroke-width="16"/>
+    <path class="laser" d="M240 66L206 276" stroke="#4dff9a" stroke-opacity=".35" stroke-width="10"/>
+    <path d="M240 66L206 276" stroke="#7dffb6" stroke-width="3.5"/>
+    <path class="laser" d="M240 66L290 280" stroke="#ff3b4e" stroke-opacity=".35" stroke-width="10"/>
+    <path d="M240 66L290 280" stroke="#ff5a69" stroke-width="3.5"/>
+    <path class="laser" d="M240 66L480 38" stroke="#ffd34d" stroke-opacity=".3" stroke-width="10"/>
+    <path d="M240 66L480 38" stroke="#ffe27a" stroke-width="3.5"/>
+    <path class="laser" d="M240 66L404 172" stroke="#fff" stroke-opacity=".28" stroke-width="10"/>
+    <path d="M240 66L404 172" stroke="#fff" stroke-width="3.5"/>
+  </g>
+
+  <g data-word="boule-a-facettes">
+    <path d="M240 14v24" stroke="#8fa1b6" stroke-width="4"/>
+    <circle cx="240" cy="66" r="32" fill="#c3d0dc"/>
+    <path d="M240 34a32 32 0 0 1 0 64q26-32 0-64z" fill="#93a5b8"/>
+    <path d="M214 48h52M208 66h64M214 84h52M240 34v64M240 34q-26 32 0 64M240 34q26 32 0 64" fill="none" stroke="#5d6e82" stroke-width="2"/>
+    <path d="M219 52h9v10h-9zM244 70h9v10h-9z" fill="#fff"/>
+    <path d="M244 51h8v11h-8z" fill="#ff8f99"/>
+    <path d="M228 70h9v10h-9z" fill="#8ff0c0"/>
+  </g>
+
+  <g data-word="sabre-laser">
+    <path class="laser" d="M78 104L176 48" stroke="#39c6ff" stroke-opacity=".35" stroke-width="20" stroke-linecap="round"/>
+    <path d="M78 104L176 48" stroke="#6fd8ff" stroke-width="10" stroke-linecap="round"/>
+    <path d="M80 103L174 49" stroke="#f0fbff" stroke-width="4" stroke-linecap="round"/>
+    <path d="M42 125L78 104" stroke="#b4c1cd" stroke-width="13" stroke-linecap="round"/>
+    <path d="M44 124L52 119M57 116L62 113" stroke="#24252d" stroke-width="13"/>
+    <circle cx="70" cy="108" r="3.5" fill="#ff3b4e"/>
+  </g>
+
+  <g data-word="etabli">
+    <path d="M30 196v66M176 196v66" stroke="#744724" stroke-width="11"/>
+    <path d="M30 236h146" stroke="#744724" stroke-width="8"/>
+    <rect x="16" y="186" width="174" height="13" rx="3" fill="#b0784a"/>
+  </g>
+
+  <g data-word="imprimante-laser">
+    <path d="M42 142h44v16H42z" fill="#fffaf0"/>
+    <rect x="28" y="152" width="72" height="34" rx="5" fill="#dbe3ea"/>
+    <path d="M28 172h72v9a5 5 0 0 1-5 5H33a5 5 0 0 1-5-5z" fill="#b4c1cd"/>
+    <path d="M40 170h48l5 12H35z" fill="#fffaf0"/>
+    <path d="M46 175h30M44 179h22" stroke="#ff3b4e" stroke-width="2"/>
+    <circle cx="90" cy="161" r="3.5" fill="#4fbf8b"/>
+    <path d="M36 161h18" stroke="#465162" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <g data-word="pointeur-laser">
+    <rect x="108" y="164" width="80" height="22" fill="transparent"/>
+    <path class="laser" d="M156 179h32" stroke="#4dff9a" stroke-opacity=".4" stroke-width="9" stroke-linecap="round"/>
+    <path d="M156 179h32" stroke="#b6ffd6" stroke-width="3" stroke-linecap="round"/>
+    <rect x="112" y="173" width="38" height="12" rx="5" fill="#24252d"/>
+    <rect x="146" y="174" width="10" height="10" rx="2" fill="#ecc25b"/>
+    <rect x="126" y="170" width="11" height="5" rx="2" fill="#ff3b4e"/>
+  </g>
+
+  <g data-word="robot">
+    <path d="M248 134v-14" stroke="#8fa1b6" stroke-width="4"/>
+    <circle cx="248" cy="118" r="5" fill="#ff3b4e"/>
+    <path d="M236 232v24M260 232v24" stroke="#6b7b90" stroke-width="10"/>
+    <path d="M224 262a10 8 0 0 1 20 0zM252 262a10 8 0 0 1 20 0z" fill="#2c5a8c"/>
+    <path d="M220 192l-10 26M276 192l10 26" stroke="#6b7b90" stroke-width="8" stroke-linecap="round"/>
+    <rect x="222" y="180" width="52" height="54" rx="8" fill="#3f8fb5"/>
+    <path d="M262 180h4a8 8 0 0 1 8 8v38a8 8 0 0 1-8 8h-4z" fill="#33769a"/>
+    <rect x="232" y="192" width="26" height="18" rx="3" fill="#202936"/>
+    <path d="M235 202h5l3-6 4 10 3-4h5" fill="none" stroke="#7dffb6" stroke-width="2"/>
+    <circle cx="237" cy="221" r="3.5" fill="#ecc25b"/>
+    <circle cx="249" cy="221" r="3.5" fill="#ff5a69"/>
+    <rect x="220" y="134" width="56" height="42" rx="10" fill="#dbe3ea"/>
+    <rect x="227" y="144" width="42" height="16" rx="8" fill="#202936"/>
+    <circle cx="238" cy="152" r="5" fill="#ff3b4e"/>
+    <circle cx="258" cy="152" r="5" fill="#ff3b4e"/>
+    <path d="M239 168h18" stroke="#6b7b90" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <g data-word="hologramme">
+    <path class="laser" d="M322 250L300 158h76l-22 92z" fill="#39c6ff" fill-opacity=".22"/>
+    <path d="M318 216q-4-32 18-36 24 4 22 36zM322 158l8 7h14l8-7 1 17a16 14 0 0 1-32 0z" fill="#6fd8ff" fill-opacity=".6" stroke="#c9f1ff" stroke-width="2"/>
+    <path d="M358 212q14-4 8-20" fill="none" stroke="#c9f1ff" stroke-width="4" stroke-linecap="round"/>
+    <path d="M331 174h2M341 174h2" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    <path d="M308 190h60M312 204h52M304 172h68" stroke="#202936" stroke-opacity=".45" stroke-width="2"/>
+    <path d="M312 250h52l8 14h-68z" fill="#6b7b90"/>
+    <rect x="320" y="246" width="36" height="6" rx="3" fill="#c9f1ff"/>
+  </g>
+
+  <g data-word="prisme">
+    <path d="M426 172l54-24v11z" fill="#ff5a69"/>
+    <path d="M426 172l54-13v11z" fill="#ffb03b"/>
+    <path d="M426 172l54-2v11z" fill="#ffe27a"/>
+    <path d="M426 172l54 9v11z" fill="#4dd68c"/>
+    <path d="M426 172l54 20v11z" fill="#4aa8ff"/>
+    <path d="M414 142l28 52h-56z" fill="#cfe9f0" fill-opacity=".9" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M414 142l28 52h-20z" fill="#9cc7d6"/>
+    <path d="M392 204h44l6 60h-56z" fill="#7d7565"/>
+    <rect x="382" y="195" width="64" height="11" rx="3" fill="#b5ac97"/>
+  </g>
+</svg>

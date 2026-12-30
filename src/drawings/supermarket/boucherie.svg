@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320">
+  <!-- Tiled wall, rail, floor and glass counter -->
+  <rect width="480" height="320" fill="#f3efe6"/><path d="M0 0h480v30H0z" fill="#b9382f"/>
+  <path d="M0 62h480M0 94h480M0 126h480M0 158h480M60 30v32M140 30v32M220 30v32M300 30v32M380 30v32M460 30v32M20 62v32M100 62v32M180 62v32M260 62v32M340 62v32M420 62v32M60 94v32M140 94v32M220 94v32M300 94v32M380 94v32M460 94v32M20 126v32M100 126v32M180 126v32M260 126v32M340 126v32M420 126v32" stroke="#ddd6c6" stroke-width="2"/>
+  <rect y="276" width="480" height="44" fill="#ece6d6"/><path d="M0 276h480" stroke="#cfc6b0" stroke-width="4"/>
+  <path d="M10 42h190M296 42h174" stroke="#8fa1b6" stroke-width="6" stroke-linecap="round"/>
+  <path d="M10 178h460v14H10z" fill="#dbe3ea"/><path d="M16 192h448v54H16z" fill="#cfe5ec"/><path d="M16 246h448v32H16z" fill="#b9382f"/><path d="M16 238h448v8H16z" fill="#fff"/>
+
+  <g data-word="saucisson">
+    <path d="M36 42v14M66 42v14M96 42v14" stroke="#7a4d2b" stroke-width="3"/><rect x="26" y="56" width="20" height="76" rx="10" fill="#8f3b34"/><rect x="56" y="56" width="20" height="84" rx="10" fill="#a34a40"/><rect x="86" y="56" width="20" height="72" rx="10" fill="#8f3b34"/>
+    <path d="M26 74l20 10M26 94l20 10M26 112l20 8M56 74l20 10M56 94l20 10M56 114l20 10M86 74l20 10M86 94l20 10" stroke="#f0dcc8" stroke-width="3"/>
+  </g>
+  <g data-word="jambon">
+    <path d="M156 42v16" stroke="#7a4d2b" stroke-width="4"/><path d="M148 58h16l2 16q26 14 22 44-6 26-32 26t-32-26q-4-30 22-44z" fill="#d9776a"/><path d="M166 74q26 14 22 44-6 26-32 26 26-30 10-70z" fill="#c05e52"/><path d="M147 54h18v8h-18z" fill="#fffaf0"/><path d="M136 100q2-12 10-16" fill="none" stroke="#f4b8ac" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g data-word="bouchere">
+    <path d="M214 178v-28q0-22 22-22h20q22 0 22 22v28z" fill="#fffaf0"/><path d="M228 144h36v34h-36z" fill="#b9382f"/><path d="M232 144v-14M260 144v-14" stroke="#b9382f" stroke-width="5"/>
+    <path d="M275 148l18 14" stroke="#fffaf0" stroke-width="12" stroke-linecap="round"/><path d="M292 166l8-10 4 4-7 11z" fill="#5f3b20"/><path d="M298 158l14-38q14 10 8 24l-14 18z" fill="#c3d0dc"/><circle cx="295" cy="164" r="7" fill="#c98d63"/>
+    <path d="M222 104q0-26 24-26t24 26v18q-24 10-48 0z" fill="#24252d"/><circle cx="246" cy="106" r="20" fill="#c98d63"/><path d="M226 100q0-18 20-18t20 18z" fill="#fffaf0"/><path d="M224 96h44v7h-44z" fill="#b9382f"/><circle cx="239" cy="109" r="2.5" fill="#24252d"/><circle cx="253" cy="109" r="2.5" fill="#24252d"/><path d="M240 117q6 5 12 0" fill="none" stroke="#7a2f22" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g data-word="saucisses">
+    <path d="M330 42q-14 22 0 40t0 36M362 42q14 22 0 40t0 36" fill="none" stroke="#c9604a" stroke-width="15" stroke-linecap="round" stroke-dasharray="30 12"/>
+    <path d="M330 42q-14 22 0 40t0 36M362 42q14 22 0 40t0 36" fill="none" stroke="#7a2f22" stroke-width="3"/><path d="M320 40h52v90h-52z" fill="transparent"/>
+  </g>
+  <g data-word="poulet-roti">
+    <path d="M396 170h76v8h-76z" fill="#8fa1b6"/><path d="M404 168q-6-38 30-40 38 2 30 40z" fill="#c9782f"/><path d="M412 166q-12-6-10-20 12-6 20 8zM456 166q12-6 10-20-12-6-20 8z" fill="#b0621f"/><path d="M402 146l-8-8M466 146l8-8" stroke="#fffaf0" stroke-width="6" stroke-linecap="round"/><path d="M420 140q10-8 22-4" fill="none" stroke="#f0b468" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g data-word="steak">
+    <path d="M36 238q-10-20 14-28 30-8 58 0 24 8 16 24-4 8-20 6-40 6-68-2z" fill="#b9302f"/><path d="M36 238q-10-20 14-28 30-8 58 0" fill="none" stroke="#f7e3d6" stroke-width="6" stroke-linecap="round"/><path d="M60 222q10 6 20-2M88 230q8 2 14-4" fill="none" stroke="#e88f86" stroke-width="4" stroke-linecap="round"/><circle cx="110" cy="220" r="6" fill="#fffaf0"/>
+  </g>
+  <g data-word="pate">
+    <path d="M186 206h110v32H186z" fill="#a8432e"/><path d="M180 200h122v10H180z" fill="#c4553d"/><path d="M192 188h98v12h-98z" fill="#b98464"/><path d="M200 194h4M216 191h4M232 195h4M250 191h4M268 194h4" stroke="#8a5a40" stroke-width="4" stroke-linecap="round"/><path d="M306 238v-24h34v24z" fill="#b98464"/><path d="M306 214h34v5h-34z" fill="#d9b08c"/><circle cx="318" cy="228" r="3" fill="#7fae5e"/><circle cx="330" cy="230" r="3" fill="#7fae5e"/>
+  </g>
+</svg>

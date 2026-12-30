@@ -1,0 +1,181 @@
+import type { FrenchWordList } from './word';
+
+export const supermarketWords = {
+  // Departments
+  boissons: {
+    fr: 'les boissons',
+    en: 'drinks',
+    gender: 'f',
+    plural: true,
+    sources: ['word:boisson'],
+  },
+  boucherie: { fr: 'la boucherie', en: "butcher's", gender: 'f' },
+  boulangerie: { fr: 'la boulangerie', en: 'bakery', gender: 'f' },
+  caisse: { fr: 'la caisse', en: 'checkout', gender: 'f' },
+  cremerie: { fr: 'la crèmerie', en: 'dairy section', gender: 'f', also: ['la crémerie'] },
+  epicerie: { fr: "l'épicerie", en: 'groceries', gender: 'f' },
+  'fruits-et-legumes': {
+    fr: 'les fruits et légumes',
+    en: 'fruit and vegetables',
+    gender: 'm',
+    plural: true,
+    also: ['les fruits et les légumes'],
+    sources: ['word:fruit', 'word:légume'],
+  },
+  poissonnerie: { fr: 'la poissonnerie', en: "fishmonger's", gender: 'f' },
+
+  // Fruit and vegetables
+  aubergine: { fr: "l'aubergine", en: 'aubergine', gender: 'f' },
+  balance: { fr: 'la balance', en: 'scales', gender: 'f' },
+  banane: { fr: 'la banane', en: 'banana', gender: 'f' },
+  carotte: { fr: 'la carotte', en: 'carrot', gender: 'f' },
+  citron: { fr: 'le citron', en: 'lemon', gender: 'm' },
+  fraises: {
+    fr: 'les fraises',
+    en: 'strawberries',
+    gender: 'f',
+    plural: true,
+    sources: ['word:fraise'],
+  },
+  orange: { fr: "l'orange", en: 'orange', gender: 'f' },
+  poireau: { fr: 'le poireau', en: 'leek', gender: 'm' },
+  pomme: { fr: 'la pomme', en: 'apple', gender: 'f' },
+  'pomme-de-terre': { fr: 'la pomme de terre', en: 'potato', gender: 'f', also: ['la patate'] },
+  raisin: {
+    fr: 'le raisin',
+    en: 'grapes',
+    gender: 'm',
+    also: ['les raisins', 'la grappe de raisin'],
+  },
+  salade: { fr: 'la salade', en: 'lettuce', gender: 'f', also: ['la laitue'] },
+  tomate: { fr: 'la tomate', en: 'tomato', gender: 'f' },
+
+  // Bakery
+  baguette: { fr: 'la baguette', en: 'baguette', gender: 'f' },
+  boulanger: { fr: 'le boulanger', en: 'baker', gender: 'm' },
+  croissant: { fr: 'le croissant', en: 'croissant', gender: 'm' },
+  eclair: { fr: "l'éclair", en: 'éclair', gender: 'm' },
+  macarons: {
+    fr: 'les macarons',
+    en: 'macarons',
+    gender: 'm',
+    plural: true,
+    sources: ['word:macaron'],
+  },
+  'pain-au-chocolat': {
+    fr: 'le pain au chocolat',
+    en: 'chocolate pastry',
+    gender: 'm',
+    also: ['la chocolatine'],
+  },
+  'pain-de-campagne': { fr: 'le pain de campagne', en: 'country loaf', gender: 'm' },
+  'tarte-aux-pommes': { fr: 'la tarte aux pommes', en: 'apple tart', gender: 'f' },
+
+  // Dairy
+  beurre: { fr: 'le beurre', en: 'butter', gender: 'm' },
+  camembert: { fr: 'le camembert', en: 'Camembert', gender: 'm' },
+  comte: { fr: 'le comté', en: 'Comté cheese', gender: 'm' },
+  'creme-fraiche': { fr: 'la crème fraîche', en: 'crème fraîche', gender: 'f' },
+  lait: { fr: 'le lait', en: 'milk', gender: 'm' },
+  oeufs: { fr: 'les œufs', en: 'eggs', gender: 'm', plural: true, sources: ['word:œuf'] },
+  roquefort: { fr: 'le roquefort', en: 'Roquefort (blue cheese)', gender: 'm' },
+  yaourt: { fr: 'le yaourt', en: 'yoghurt', gender: 'm', also: ['le yogourt', 'le yoghourt'] },
+
+  // Butcher's
+  bouchere: { fr: 'la bouchère', en: 'butcher', gender: 'f' },
+  jambon: { fr: 'le jambon', en: 'ham', gender: 'm' },
+  pate: { fr: 'le pâté', en: 'pâté', gender: 'm' },
+  'poulet-roti': {
+    fr: 'le poulet rôti',
+    en: 'roast chicken',
+    gender: 'm',
+    sources: ['word:poulet', 'word:rôti'],
+  },
+  saucisses: {
+    fr: 'les saucisses',
+    en: 'sausages',
+    gender: 'f',
+    plural: true,
+    sources: ['word:saucisse'],
+  },
+  saucisson: { fr: 'le saucisson', en: 'dry-cured sausage', gender: 'm' },
+  steak: { fr: 'le steak', en: 'steak', gender: 'm', also: ['le bifteck'] },
+
+  // Fishmonger's
+  crabe: { fr: 'le crabe', en: 'crab', gender: 'm' },
+  crevettes: {
+    fr: 'les crevettes',
+    en: 'prawns',
+    gender: 'f',
+    plural: true,
+    sources: ['word:crevette'],
+  },
+  glace: { fr: 'la glace', en: 'ice', gender: 'f' },
+  huitres: {
+    fr: 'les huîtres',
+    en: 'oysters',
+    gender: 'f',
+    plural: true,
+    sources: ['word:huître'],
+  },
+  moules: { fr: 'les moules', en: 'mussels', gender: 'f', plural: true, sources: ['word:moule'] },
+  poisson: { fr: 'le poisson', en: 'fish', gender: 'm' },
+  poissonnier: { fr: 'le poissonnier', en: 'fishmonger', gender: 'm' },
+  saumon: { fr: 'le saumon', en: 'salmon', gender: 'm' },
+
+  // Groceries
+  biscuits: {
+    fr: 'les biscuits',
+    en: 'biscuits',
+    gender: 'm',
+    plural: true,
+    also: ['les gâteaux secs'],
+    sources: ['word:biscuit'],
+  },
+  'boite-de-conserve': {
+    fr: 'la boîte de conserve',
+    en: 'tin',
+    gender: 'f',
+    also: ['la conserve'],
+  },
+  'cafe-moulu': { fr: 'le café', en: 'coffee', gender: 'm' },
+  chocolat: { fr: 'le chocolat', en: 'chocolate', gender: 'm' },
+  confiture: { fr: 'la confiture', en: 'jam', gender: 'f' },
+  farine: { fr: 'la farine', en: 'flour', gender: 'f' },
+  'huile-d-olive': { fr: "l'huile d'olive", en: 'olive oil', gender: 'f' },
+  miel: { fr: 'le miel', en: 'honey', gender: 'm' },
+  moutarde: { fr: 'la moutarde', en: 'mustard', gender: 'f' },
+  pates: { fr: 'les pâtes', en: 'pasta', gender: 'f', plural: true, sources: ['word:pâte'] },
+  riz: { fr: 'le riz', en: 'rice', gender: 'm' },
+  sel: { fr: 'le sel', en: 'salt', gender: 'm' },
+
+  // Drinks
+  biere: { fr: 'la bière', en: 'beer', gender: 'f' },
+  cidre: { fr: 'le cidre', en: 'cider', gender: 'm' },
+  'eau-minerale': { fr: "l'eau minérale", en: 'mineral water', gender: 'f' },
+  'jus-d-orange': { fr: "le jus d'orange", en: 'orange juice', gender: 'm' },
+  limonade: { fr: 'la limonade', en: 'lemonade', gender: 'f' },
+  sirop: { fr: 'le sirop', en: 'cordial', gender: 'm' },
+  vin: { fr: 'le vin', en: 'wine', gender: 'm' },
+
+  // Checkout
+  argent: { fr: "l'argent", en: 'money', gender: 'm' },
+  caissiere: { fr: 'la caissière', en: 'cashier', gender: 'f' },
+  'carte-bancaire': {
+    fr: 'la carte bancaire',
+    en: 'bank card',
+    gender: 'f',
+    also: ['la carte de crédit', 'la carte bleue', 'la carte de paiement'],
+  },
+  chariot: { fr: 'le chariot', en: 'trolley', gender: 'm', also: ['le caddie', 'le caddy'] },
+  cliente: { fr: 'la cliente', en: 'customer', gender: 'f' },
+  panier: { fr: 'le panier', en: 'basket', gender: 'm' },
+  sac: { fr: 'le sac', en: 'bag', gender: 'm' },
+  'tapis-roulant': { fr: 'le tapis roulant', en: 'conveyor belt', gender: 'm' },
+  'ticket-de-caisse': {
+    fr: 'le ticket de caisse',
+    en: 'receipt',
+    gender: 'm',
+    also: ['le ticket', 'le reçu'],
+  },
+} as const satisfies FrenchWordList;

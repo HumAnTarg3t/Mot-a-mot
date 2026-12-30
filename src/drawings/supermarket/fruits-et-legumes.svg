@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320">
+  <defs>
+    <g id="crate"><path d="M0 0h70v36H0z" fill="#b0784a"/><path d="M0 11h70M0 24h70" stroke="#8a5a34" stroke-width="3"/><path d="M0 0h6v36H0zM64 0h6v36h-6z" fill="#c98f5c"/></g>
+  </defs>
+  <!-- Wall, awning, floor and display stands -->
+  <rect width="480" height="320" fill="#d9e8b4"/>
+  <path d="M0 0h480v26H0z" fill="#fffaf0"/>
+  <path d="M0 0h40v26H0zM80 0h40v26H80zM160 0h40v26h-40zM240 0h40v26h-40zM320 0h40v26h-40zM400 0h40v26h-40z" fill="#2f8f5b"/>
+  <rect y="276" width="480" height="44" fill="#ece6d6"/><path d="M0 276h480" stroke="#cfc6b0" stroke-width="4"/>
+  <path d="M6 172h468v18H6z" fill="#2f6b4a"/><path d="M6 190h468v66H6z" fill="#285c40"/>
+  <path d="M6 262h468v14H6z" fill="#2f6b4a"/><path d="M20 276h12v14H20zM448 276h12v14h-12z" fill="#1f4833"/>
+
+  <g data-word="pomme">
+    <g fill="#d8402f"><circle cx="24" cy="130" r="12"/><circle cx="47" cy="130" r="12"/><circle cx="69" cy="130" r="12"/><circle cx="35" cy="114" r="12"/><circle cx="58" cy="114" r="12"/></g>
+    <path d="M35 104q2-7 8-7M58 104q2-7 8-7" fill="none" stroke="#3f7d3c" stroke-width="3" stroke-linecap="round"/><path d="M29 110q2-4 5-4M52 110q2-4 5-4" stroke="#ff9a8c" fill="none" stroke-width="3" stroke-linecap="round"/>
+    <use href="#crate" x="11" y="136"/>
+  </g>
+  <g data-word="banane">
+    <path d="M94 104q0 34 40 30 18-2 20-12-18 6-32-2-14-6-16-20zM98 122q8 20 36 18 18-2 22-12-20 4-34-4z" fill="#ffd84d"/><path d="M92 98h16v8H92z" fill="#7a5a1e"/>
+    <path d="M100 112q6 20 34 18" fill="none" stroke="#e0ab2c" stroke-width="3"/>
+    <use href="#crate" x="89" y="136"/>
+  </g>
+  <g data-word="orange">
+    <g fill="#f0913a"><circle cx="180" cy="130" r="12"/><circle cx="203" cy="130" r="12"/><circle cx="225" cy="130" r="12"/><circle cx="191" cy="114" r="12"/><circle cx="214" cy="114" r="12"/></g>
+    <circle cx="193" cy="109" r="2" fill="#3f7d3c"/><circle cx="216" cy="109" r="2" fill="#3f7d3c"/>
+    <use href="#crate" x="167" y="136"/>
+  </g>
+  <g data-word="fraises">
+    <path d="M250 118q12-8 22 0-2 16-11 20-9-4-11-20zM271 118q12-8 22 0-2 16-11 20-9-4-11-20zM292 118q12-8 22 0-2 16-11 20-9-4-11-20zM260 102q12-8 22 0-2 16-11 20-9-4-11-20zM282 102q12-8 22 0-2 16-11 20-9-4-11-20z" fill="#e0303a"/>
+    <path d="M264 100l7-6 7 6-7 4zM286 100l7-6 7 6-7 4zM254 116l7-5 7 5-7 4zM275 116l7-5 7 5-7 4zM296 116l7-5 7 5-7 4z" fill="#3f8f3c"/>
+    <path d="M268 110h2M276 110h2M290 110h2M298 110h2M258 126h2M279 126h2M300 126h2" stroke="#ffe27a" stroke-width="2"/>
+    <use href="#crate" x="245" y="136"/>
+  </g>
+  <g data-word="raisin">
+    <path d="M358 98q0-10 10-12" stroke="#7a4d2b" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M362 96q14-12 26 0-10 12-26 0z" fill="#5d9950"/>
+    <g fill="#6f3f8f"><circle cx="338" cy="104" r="8"/><circle cx="352" cy="102" r="8"/><circle cx="366" cy="104" r="8"/><circle cx="380" cy="110" r="8"/><circle cx="334" cy="118" r="8"/><circle cx="348" cy="116" r="8"/><circle cx="362" cy="118" r="8"/><circle cx="376" cy="123" r="8"/><circle cx="342" cy="130" r="8"/><circle cx="357" cy="131" r="8"/><circle cx="371" cy="134" r="8"/></g>
+    <path d="M335 101h2M349 99h2M345 113h2M359 115h2" stroke="#cda6e0" stroke-width="4" stroke-linecap="round"/>
+    <use href="#crate" x="323" y="136"/>
+  </g>
+  <g data-word="citron">
+    <g fill="#ffe14d"><ellipse cx="416" cy="130" rx="14" ry="10"/><ellipse cx="442" cy="130" rx="14" ry="10"/><ellipse cx="460" cy="129" rx="12" ry="10"/><ellipse cx="428" cy="115" rx="14" ry="10"/><ellipse cx="452" cy="115" rx="14" ry="10"/><path d="M412 113l-6 3 8 4zM466 112l5 3-5 3z"/></g>
+    <path d="M420 111q6-4 12-2M444 111q6-4 12-2" fill="none" stroke="#fff6b8" stroke-width="3" stroke-linecap="round"/>
+    <use href="#crate" x="401" y="136"/>
+  </g>
+
+  <g data-word="balance">
+    <path d="M240 26v14" stroke="#5d6e82" stroke-width="5"/><rect x="214" y="38" width="52" height="34" rx="6" fill="#dbe3ea"/><circle cx="240" cy="55" r="13" fill="#fffaf0" stroke="#5d6e82" stroke-width="3"/><path d="M240 55l6-8" stroke="#d8402f" stroke-width="3" stroke-linecap="round"/>
+    <path d="M224 72l-10 12M256 72l10 12" stroke="#5d6e82" stroke-width="3"/><path d="M206 84h68q-6 12-34 12t-34-12z" fill="#b4c1cd"/>
+  </g>
+
+  <g data-word="tomate">
+    <g fill="#e4452f"><ellipse cx="25" cy="220" rx="13" ry="11"/><ellipse cx="48" cy="220" rx="13" ry="11"/><ellipse cx="68" cy="220" rx="13" ry="11"/><ellipse cx="36" cy="204" rx="13" ry="11"/><ellipse cx="58" cy="204" rx="13" ry="11"/></g>
+    <path d="M30 195l6 3 6-3-3 6h-6zM52 195l6 3 6-3-3 6h-6zM42 211l6 3 6-3-3 6h-6z" fill="#3f8f3c"/>
+    <use href="#crate" x="11" y="226"/>
+  </g>
+  <g data-word="carotte">
+    <path d="M100 196l-6-14M106 196v-16M112 196l6-14M128 198l-5-14M134 198l1-16M140 198l7-13" stroke="#4d9a3f" stroke-width="5" stroke-linecap="round"/>
+    <path d="M96 196h20l-7 34h-6zM124 198h20l-7 32h-6zM110 206h20l-7 26h-6zM138 206h18l-7 24h-5z" fill="#f08a2c"/><path d="M100 206h10M128 208h10M114 216h8" stroke="#cf6a14" stroke-width="2.5"/>
+    <use href="#crate" x="89" y="226"/>
+  </g>
+  <g data-word="salade">
+    <path d="M176 230q-14-14 0-24 2-16 18-14 12-10 22 0 16 0 16 16 12 10 0 22z" fill="#7dbb52"/><path d="M186 230q-8-12 4-18 4-10 14-6 12-4 14 6 12 8 4 18z" fill="#a9d977"/><path d="M203 230v-20M192 224l-6-8M214 224l6-8" stroke="#e2f3c4" stroke-width="3" stroke-linecap="round"/>
+    <use href="#crate" x="167" y="226"/>
+  </g>
+  <g data-word="pomme-de-terre">
+    <g fill="#c99a5b"><ellipse cx="260" cy="220" rx="14" ry="10"/><ellipse cx="284" cy="221" rx="13" ry="10"/><ellipse cx="303" cy="220" rx="12" ry="10"/><ellipse cx="271" cy="206" rx="14" ry="10"/><ellipse cx="294" cy="206" rx="13" ry="10"/></g>
+    <path d="M266 203h2M275 208h2M290 203h2M298 208h2M256 219h2M284 222h2M304 219h2" stroke="#8a6232" stroke-width="3" stroke-linecap="round"/>
+    <use href="#crate" x="245" y="226"/>
+  </g>
+  <g data-word="poireau">
+    <path d="M334 206l-6-26M340 206v-30M348 206l5-28M360 206l-4-26M368 206l1-30M376 206l8-26" stroke="#3f8a4a" stroke-width="8" stroke-linecap="round"/>
+    <path d="M332 204h18v26h-18zM358 204h20v26h-20z" fill="#cfe6b0"/><path d="M332 216h18v14h-18zM358 216h20v14h-20z" fill="#fbf8ea"/>
+    <use href="#crate" x="323" y="226"/>
+  </g>
+  <g data-word="aubergine">
+    <path d="M410 200q10-8 20 2 12 12 12 22 0 8-12 8-22-2-24-18-1-10 4-14zM438 196q10-8 20 2 12 12 10 24-2 8-12 6-22-4-22-18 0-10 4-14z" fill="#5a2f6e"/><path d="M416 206q8 2 12 12M444 202q8 2 12 12" fill="none" stroke="#a47cb8" stroke-width="3" stroke-linecap="round"/>
+    <path d="M404 200l6-10 14 8-10 8zM432 196l6-10 14 8-10 8z" fill="#4d9a3f"/>
+    <use href="#crate" x="401" y="226"/>
+  </g>
+</svg>

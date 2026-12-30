@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320">
+  <!-- Striped wall and oak floor -->
+  <rect width="480" height="256" fill="#e6a596"/>
+  <path d="M20 0v246M60 0v246M100 0v246M140 0v246M180 0v246M220 0v246M260 0v246M300 0v246M340 0v246M380 0v246M420 0v246M460 0v246" stroke="#ecb4a6" stroke-width="12"/>
+  <rect y="246" width="480" height="10" fill="#fbeee4"/>
+  <rect y="256" width="480" height="64" fill="#b87f4b"/>
+  <path d="M0 272h480M0 291h480M80 256v16M230 256v16M400 256v16M150 272v19M310 272v19M450 272v19M50 291v29M240 291v29M370 291v29" stroke="#a06a39" stroke-width="2"/>
+
+  <g data-word="fenetre">
+    <rect x="42" y="42" width="84" height="122" rx="3" fill="#fffaf0"/>
+    <path d="M49 49h31v108H49zM88 49h31v108H88z" fill="#2f4a78"/>
+    <circle cx="103" cy="70" r="9" fill="#fbe9b7"/>
+    <path d="M58 64h2v2h-2zM70 82h2v2h-2zM56 98h2v2h-2zM108 96h2v2h-2zM94 106h2v2h-2z" fill="#fffaf0"/>
+    <path d="M49 136h10v-10h12v14h9v17H49zM88 132h12v8h8v-14h11v31H88z" fill="#1d2f52"/>
+    <path d="M49 88h31M88 88h31" stroke="#fffaf0" stroke-width="4"/>
+    <rect x="37" y="162" width="94" height="8" rx="2" fill="#fbeee4"/>
+  </g>
+
+  <g data-word="rideaux">
+    <path d="M18 32h132" stroke="#b98b2f" stroke-width="5" stroke-linecap="round"/>
+    <path d="M24 34h34q0 62-18 82 4 28 2 54H24z" fill="#3f7d78"/>
+    <path d="M144 34h-34q0 62 18 82-4 28-2 54h18z" fill="#3f7d78"/>
+    <path d="M34 36v131M46 36q0 48-10 76M134 36v131M122 36q0 48 10 76" fill="none" stroke="#326661" stroke-width="3"/>
+    <path d="M23 116h19M126 116h19" stroke="#ecc25b" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <g data-word="table-de-chevet">
+    <path d="M110 260l-2 12M148 260l2 12" stroke="#5f3b20" stroke-width="5" stroke-linecap="round"/>
+    <rect x="106" y="218" width="46" height="44" rx="3" fill="#8a5a34"/>
+    <rect x="111" y="228" width="36" height="14" rx="2" fill="#a87344"/>
+    <rect x="111" y="245" width="36" height="13" rx="2" fill="#a87344"/>
+    <circle cx="129" cy="235" r="2.5" fill="#ecc25b"/>
+    <circle cx="129" cy="251.5" r="2.5" fill="#ecc25b"/>
+    <rect x="102" y="212" width="54" height="8" rx="2" fill="#744724"/>
+  </g>
+
+  <g data-word="reveil">
+    <path d="M120 206l-4 6M138 206l4 6" stroke="#7a2f22" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="120" cy="180" r="6" fill="#ecc25b"/>
+    <circle cx="138" cy="180" r="6" fill="#ecc25b"/>
+    <circle cx="129" cy="195" r="16" fill="#c4553d"/>
+    <circle cx="129" cy="195" r="11.5" fill="#fffaf0"/>
+    <path d="M129 195v-7M129 195l5 3" stroke="#24252d" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <g data-word="lit">
+    <path d="M176 258v16M350 258v16" stroke="#4f301a" stroke-width="8" stroke-linecap="round"/>
+    <path d="M166 164a10 10 0 0 1 20 0v98h-20z" fill="#7a4d2b"/>
+    <path d="M342 212a8 8 0 0 1 16 0v50h-16z" fill="#7a4d2b"/>
+    <rect x="180" y="242" width="168" height="18" fill="#94623a"/>
+    <rect x="184" y="218" width="160" height="26" rx="6" fill="#fffaf0"/>
+    <path d="M184 234h160v4a6 6 0 0 1-6 6H190a6 6 0 0 1-6-6z" fill="#e6dcc6"/>
+  </g>
+
+  <g data-word="oreiller">
+    <path d="M192 200q20-8 42 0 6 10 0 20-22 5-42 0-6-10 0-20z" fill="#ffffff"/>
+    <path d="M192 214q20 6 43 0-1 4-1 6-22 5-42 0z" fill="#dfe6ec"/>
+  </g>
+
+  <g data-word="couette">
+    <path d="M238 210q8-10 22-9h70q12 0 13 12v32q-9 8-18 0-9 8-18 0-9 8-18 0-9 8-18 0-9 8-18 0-9 6-15 0z" fill="#41658f"/>
+    <path d="M238 210q8-10 22-9l-6 46q-10 4-16-2z" fill="#d6e4ee"/>
+    <path d="M276 203v42M300 203v42M324 203v42" stroke="#54799f" stroke-width="5"/>
+  </g>
+
+  <g data-word="etagere">
+    <path d="M204 118v14l12-14zM334 118v14l-12-14z" fill="#5f3b20"/>
+    <rect x="190" y="108" width="158" height="11" rx="2" fill="#8a5a34"/>
+  </g>
+
+  <g data-word="livres">
+    <path d="M206 64h12v44h-12z" fill="#c4553d"/>
+    <path d="M219 70h10v38h-10z" fill="#ecc25b"/>
+    <path d="M230 60h13v48h-13z" fill="#2c5aa0"/>
+    <path d="M247 74l10-4 13 34-9 4z" fill="#3f7d78"/>
+    <path d="M206 74h12M230 70h13M230 98h13" stroke="#fffaf0" stroke-width="2.5"/>
+  </g>
+
+  <g data-word="vase">
+    <path d="M310 78V54M306 80l-10-18M314 80l10-16" stroke="#3f7d3c" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="310" cy="49" r="8" fill="#fffaf0"/>
+    <circle cx="294" cy="58" r="7" fill="#c4553d"/>
+    <circle cx="326" cy="60" r="7" fill="#ecc25b"/>
+    <circle cx="310" cy="49" r="3" fill="#ecc25b"/>
+    <path d="M301 76h18q-2 6 3 12 5 14-6 20h-12q-11-6-6-20 5-6 3-12z" fill="#7fb8c9"/>
+    <path d="M298 90h24" stroke="#fffaf0" stroke-width="3"/>
+  </g>
+
+  <g data-word="armoire">
+    <path d="M382 262h12v10h-12zM454 262h12v10h-12z" fill="#35516e"/>
+    <rect x="376" y="60" width="96" height="204" rx="2" fill="#54799f"/>
+    <path d="M370 52q54-22 108 0v10H370z" fill="#41658f"/>
+    <path d="M384 72h36v70h-36zM428 72h36v70h-36zM384 152h36v98h-36zM428 152h36v98h-36z" fill="#6a90b6"/>
+    <path d="M424 64v194" stroke="#35516e" stroke-width="2.5"/>
+    <circle cx="417" cy="147" r="3.5" fill="#ecc25b"/>
+    <circle cx="431" cy="147" r="3.5" fill="#ecc25b"/>
+  </g>
+</svg>

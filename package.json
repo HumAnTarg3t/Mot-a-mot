@@ -1,0 +1,34 @@
+{
+  "name": "mot-a-mot",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Learn French or Norwegian by tapping what you see in a drawn neighbourhood",
+  "homepage": "https://humantarg3t.github.io/Mot-a-mot/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HumAnTarg3t/Mot-a-mot.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "dev:lan": "vite --host --port 5173 --strictPort",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0",
+    "node": "^24.24.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.2"
+  }
+}

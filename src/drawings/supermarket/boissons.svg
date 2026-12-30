@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320">
+  <!-- Wall, floor and shelving -->
+  <rect width="480" height="320" fill="#4d8a76"/><rect y="276" width="480" height="44" fill="#ece6d6"/><path d="M0 276h480" stroke="#cfc6b0" stroke-width="4"/>
+  <rect x="10" y="14" width="460" height="270" rx="4" fill="#5f3b20"/><path d="M20 22h440v114H20zM20 148h440v122H20z" fill="#dcead9"/>
+
+  <g data-word="eau-minerale">
+    <path d="M44 48h14v10q10 8 10 20v58H34V78q0-12 10-20zM88 48h14v10q10 8 10 20v58H78V78q0-12 10-20z" fill="#a9dcf0"/><path d="M42 38h18v11H42zM86 38h18v11H86z" fill="#2c7fc0"/><path d="M34 86h34v26H34zM78 86h34v26H78z" fill="#fff"/><path d="M38 108l9-14 6 8 4-6 8 12zM82 108l9-14 6 8 4-6 8 12z" fill="#2c7fc0"/><path d="M36 122h30M80 122h30" stroke="#d9f2fb" stroke-width="4"/>
+  </g>
+  <g data-word="jus-d-orange">
+    <path d="M144 66l10-20h36l10 20v70h-56z" fill="#f0913a"/><path d="M154 46h36v-8h-36z" fill="#d9701c"/><path d="M144 84h56v36h-56z" fill="#fffaf0"/><circle cx="172" cy="102" r="14" fill="#f0913a"/><path d="M172 90v24M160 102h24M164 94l16 16M180 94l-16 16" stroke="#ffd29a" stroke-width="2.5"/>
+  </g>
+  <g data-word="limonade">
+    <path d="M238 52h16v14q12 10 12 22v48h-40V88q0-12 12-22zM292 52h16v14q12 10 12 22v48h-40V88q0-12 12-22z" fill="#f4eea0"/><path d="M236 40h20v13h-20zM290 40h20v13h-20z" fill="#fffaf0"/><path d="M234 46h24M288 46h24" stroke="#c4402c" stroke-width="4"/><circle cx="246" cy="104" r="12" fill="#ffe14d" stroke="#d9b51c" stroke-width="3"/><circle cx="300" cy="104" r="12" fill="#ffe14d" stroke="#d9b51c" stroke-width="3"/><path d="M246 95v18M237 104h18M300 95v18M291 104h18" stroke="#fffbe0" stroke-width="2.5"/>
+  </g>
+  <g data-word="sirop">
+    <path d="M356 56h14v16q14 6 14 18v46h-42V90q0-12 14-18z" fill="#c22f55"/><path d="M354 44h18v13h-18z" fill="#fffaf0"/><path d="M342 94h42v26h-42z" fill="#fffaf0"/><circle cx="359" cy="110" r="6" fill="#c22f55"/><circle cx="368" cy="106" r="6" fill="#c22f55"/><path d="M412 56h14v16q14 6 14 18v46h-42V90q0-12 14-18z" fill="#3f9a5a"/><path d="M410 44h18v13h-18z" fill="#fffaf0"/><path d="M398 94h42v26h-42z" fill="#fffaf0"/><path d="M410 114q0-14 18-14-2 16-18 14z" fill="#3f9a5a"/>
+  </g>
+
+  <g data-word="vin">
+    <path d="M46 164h12v30q10 6 10 18v58H36v-58q0-12 10-18zM90 164h12v30q10 6 10 18v58H80v-58q0-12 10-18z" fill="#4a1a2c"/><path d="M46 160h12v20H46zM90 160h12v20H90z" fill="#8f1f3a"/><path d="M36 218h32v30H36zM80 218h32v30H80z" fill="#fbf4e2"/><path d="M44 232h16M88 232h16" stroke="#8f1f3a" stroke-width="4"/>
+    <path d="M124 214h30q0 24-13 26v22h10v8h-24v-8h10v-22q-13-2-13-26z" fill="#d6ecf4"/><path d="M126 222h26q-2 14-13 15-11-1-13-15z" fill="#a3213f"/>
+  </g>
+  <g data-word="cidre">
+    <path d="M196 170h16v24q14 10 14 26v50h-44v-50q0-16 14-26zM246 170h16v24q14 10 14 26v50h-44v-50q0-16 14-26z" fill="#8a6a1f"/><path d="M194 160h20v16h-20zM244 160h20v16h-20z" fill="#e0b52c"/><path d="M182 222h44v30h-44zM232 222h44v30h-44z" fill="#fffaf0"/><circle cx="204" cy="238" r="8" fill="#d8402f"/><circle cx="254" cy="238" r="8" fill="#d8402f"/><path d="M204 230q2-5 6-5M254 230q2-5 6-5" fill="none" stroke="#3f7d3c" stroke-width="2.5"/>
+  </g>
+  <g data-word="biere">
+    <path d="M314 184h12v18q8 6 8 14v54h-28v-54q0-8 8-14zM346 184h12v18q8 6 8 14v54h-28v-54q0-8 8-14z" fill="#7a4414"/><path d="M312 178h16v8h-16zM344 178h16v8h-16z" fill="#ecc25b"/><path d="M306 222h28v24h-28zM338 222h28v24h-28z" fill="#fffaf0"/><path d="M313 240l7-12 7 12zM345 240l7-12 7 12z" fill="#c4402c"/>
+    <path d="M436 226h8a10 10 0 0 1 0 28h-8" fill="none" stroke="#d6ecf4" stroke-width="7"/><path d="M388 212h48v58h-48z" fill="#f0b43a"/><path d="M382 212a10 10 0 0 1 12-12 12 12 0 0 1 20-4 12 12 0 0 1 18 6 9 9 0 0 1 8 14q-6 8-12 2-6 8-14 0-8 8-16 0-14 6-16-6z" fill="#fffdf4"/><path d="M400 228v32M412 228v32M424 228v32" stroke="#ffd67a" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

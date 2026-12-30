@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320">
+  <!-- Plywood wall with panels and small holds, and the floor -->
+  <rect width="480" height="320" fill="#e6c596"/>
+  <path d="M0 0h118v232H0z" fill="#ecd0a5"/><path d="M118 0h112v232H118z" fill="#dfba87"/><path d="M118 0v232M230 0v232" stroke="#c99f69" stroke-width="3"/>
+  <path d="M0 120l118-34v146H0z" fill="#3a9a9a"/><path d="M0 120l118-34v10L0 130z" fill="#2f8080"/><path d="M230 140h250v92H230z" fill="#d8a96f"/><path d="M118 176l112-40v96H118z" fill="#f0b43a"/><path d="M118 176l112-40v9l-112 40z" fill="#d1901f"/>
+  <path d="M20 26h.1M52 26h.1M84 26h.1M20 98h.1M96 60h.1M140 26h.1M172 100h.1M206 26h.1M206 64h.1M140 120h.1M260 160h.1M292 160h.1M324 160h.1M356 160h.1M388 160h.1M260 196h.1M292 196h.1M324 196h.1M356 196h.1M20 160h.1M52 196h.1M84 160h.1M140 206h.1M206 206h.1" stroke="#7a5a34" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+  <path d="M137 44q10-12 22-3 5 9-4 14-16 3-18-11z" fill="#8f6fc0"/><path d="M192 72q12-8 20 2 2 11-9 12-14-1-11-14z" fill="#8f6fc0"/><path d="M130 158q11-8 19 1 2 10-8 12-13-1-11-13z" fill="#8f6fc0"/><path d="M204 170q12-7 19 3 1 10-9 11-13-2-10-14z" fill="#8f6fc0"/>
+  <path d="M262 176q14-8 22 4 0 10-12 10-12-3-10-14z" fill="#5d9950"/><path d="M330 178q12-9 21 1 1 11-10 12-13-2-11-13z" fill="#e4674a"/><path d="M24 178q12-9 21 1 1 11-10 12-13-2-11-13z" fill="#f6d96b"/><path d="M76 200q11-8 18 1 1 10-9 11-11-2-9-12z" fill="#f6d96b"/>
+  <rect y="228" width="480" height="92" fill="#8e8578"/>
+
+  <g data-word="surplomb">
+    <path d="M250 0h230v92H286z" fill="#c4704c"/><path d="M250 0h20l34 92h-18z" fill="#a85a3a"/><path d="M286 92h194v52H338z" fill="#6f3823"/><path d="M286 92h194v6H288z" fill="#8a4a30"/>
+    <path d="M330 34q14-12 26 0 4 13-9 16-18 0-17-16z" fill="#f6d96b"/><path d="M404 22q12-10 23 0 3 12-9 14-15-1-14-14z" fill="#9ccbdc"/><path d="M372 64q16-9 26 3 0 13-15 13-14-3-11-16z" fill="#f6d96b"/><path d="M440 58q12-8 20 2 1 12-10 12-13-2-10-14z" fill="#9ccbdc"/><path d="M352 110q18-6 30 4 0 12-16 12-15-3-14-16zM420 108q17-6 28 4 0 12-15 12-14-3-13-16z" fill="#d9b63f"/>
+  </g>
+  <g data-word="prise">
+    <path d="M26 40q8-18 34-16 28 0 34 18 3 22-18 28-32 8-46-6-8-10-4-24z" fill="#d8402f"/><path d="M30 36q10-12 30-11 24 0 31 13-10 9-32 8-20 0-29-10z" fill="#f08a70"/><path d="M38 37q9-6 22-5 16 0 24 6-9 4-24 4-15 0-22-5z" fill="#8f2418"/><circle cx="60" cy="58" r="5" fill="#8f2418"/><path d="M44 31q14-5 30 0" fill="none" stroke="#fffaf0" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  </g>
+
+  <g data-word="tapis-de-reception">
+    <path d="M22 224h436l22 40H0z" fill="#4d8fc0"/><path d="M0 264h480v36H0z" fill="#2c5f8f"/><path d="M0 264h480v5H0z" fill="#7fb4d8"/><path d="M160 224l-6 40v36M320 224l6 40v36" fill="none" stroke="#23507a" stroke-width="3"/><path d="M0 284h480" stroke="#23507a" stroke-width="2" stroke-dasharray="7 5"/>
+  </g>
+
+  <g data-word="grimpeuse">
+    <path d="M168 104q-16-18-20-50M186 104q12-6 16-24" fill="none" stroke="#a9693f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><circle cx="148" cy="50" r="6" fill="#a9693f"/><circle cx="202" cy="77" r="6" fill="#a9693f"/>
+    <path d="M168 146q-22 0-26 16l-2 2M186 146q22 6 20 22l6 6" fill="none" stroke="#24375c" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M132 160l16-3 2 10-17 3zM206 170l15 1-2 11-15-3z" fill="#e4674a"/>
+    <path d="M162 100h30l-4 36q-1 14-11 14t-12-14z" fill="#d8402f"/><path d="M162 100l8-2 7 14 7-14 8 2-5 20-10 6-10-6z" fill="#a9693f"/><path d="M165 104l12 20 12-20" fill="none" stroke="#d8402f" stroke-width="5"/>
+    <path d="M163 135h28l1 12q-14 10-29 0z" fill="#24375c"/>
+    <circle cx="177" cy="84" r="14" fill="#4a2a18"/><path d="M172 72q14-6 18 6l4 24q-8 6-12-2z" fill="#5f3720"/><path d="M172 74l12-3 1 5-12 3z" fill="#f6d96b"/>
+  </g>
+
+  <g data-word="magnesie">
+    <path d="M28 214h76v48H28z" fill="transparent"/><path d="M26 254q4-12 18-10 8-10 22-6 14-6 22 6 14 0 14 10-4 8-38 8t-38-8z" fill="#fffdf6" opacity=".85"/>
+    <path d="M42 226l20-8 20 8v20l-20 9-20-9z" fill="#fffdf6"/><path d="M62 235l20-9v20l-20 9z" fill="#d9d5c8"/><path d="M42 226l20 9v20l-20-9z" fill="#eeebe0"/>
+    <path d="M80 240l10-4 11 4v12l-11 5-10-5z" fill="#fffdf6"/><path d="M90 245l11-5v12l-11 5z" fill="#d9d5c8"/>
+    <path d="M34 214h.1M46 206h.1M86 214h.1M98 224h.1M24 230h.1" stroke="#fffdf6" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g data-word="brosse">
+    <path d="M228 226h84v34h-84z" fill="transparent"/><path d="M232 252q-5-5 1-9l50-11q8-1 10 5l1 5-52 12q-7 1-10-2z" fill="#c98f52"/><path d="M234 250l58-13 1 5-51 12q-5 1-8-4z" fill="#a87344"/><circle cx="240" cy="246" r="2.500" fill="#fffaf0"/>
+    <path d="M284 230l22-5q6 0 7 5l1 5-29 7z" fill="#c98f52"/><path d="M285 241l29-7 4 15-29 7z" fill="#fffaf0"/><path d="M291 241l4 14M298 239l4 14M305 237l4 14M311 236l4 14" stroke="#c9c0a8" stroke-width="2"/>
+  </g>
+  <g data-word="chaussons-d-escalade">
+    <path d="M366 212h96v50h-96z" fill="transparent"/>
+    <path d="M372 246q-2-22 6-32h16q2 10 12 14 14 4 18 14 1 8-8 8h-36q-7 0-8-4z" fill="#2c5aa0"/><path d="M371 244h54q1 8-8 8h-38q-8 0-8-8z" fill="#24252d"/><path d="M378 214h16v6h-17z" fill="#1d3d73"/><path d="M385 232l18-6M388 240l21-7" stroke="#f6d96b" stroke-width="5" stroke-linecap="round"/><path d="M376 214q-6-8 2-10" fill="none" stroke="#f6d96b" stroke-width="3"/>
+    <path d="M410 254q-2-22 6-32h16q2 10 12 14 14 4 18 14 1 8-8 8h-36q-7 0-8-4z" fill="#3f73c2"/><path d="M409 252h54q1 8-8 8h-38q-8 0-8-8z" fill="#24252d"/><path d="M416 222h16v6h-17z" fill="#23508f"/><path d="M423 240l18-6M426 248l21-7" stroke="#f6d96b" stroke-width="5" stroke-linecap="round"/><path d="M414 222q-6-8 2-10" fill="none" stroke="#f6d96b" stroke-width="3"/>
+  </g>
+</svg>

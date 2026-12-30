@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320">
+  <!-- Wall, floor and refrigerated cabinet -->
+  <rect width="480" height="320" fill="#a5cbe0"/>
+  <rect y="276" width="480" height="44" fill="#ece6d6"/><path d="M0 276h480" stroke="#cfc6b0" stroke-width="4"/>
+  <rect x="10" y="18" width="460" height="264" rx="10" fill="#f7fafb"/><rect x="24" y="44" width="432" height="216" fill="#d5e9f1"/><path d="M24 44h432v10H24z" fill="#fff"/>
+  <path d="M24 146h432v10H24zM24 250h432v10H24z" fill="#9fb8c4"/><path d="M24 156h432v5H24z" fill="#bcd3dd"/>
+
+  <g data-word="lait">
+    <path d="M44 88l10-18h24l10 18v58H44z" fill="#fff" stroke="#b9cfd9" stroke-width="2"/><path d="M44 106h44v40H44z" fill="#2c7fc0"/><path d="M54 62h24v10H54z" fill="#2c7fc0"/><path d="M58 122q0-10 8-16 8 6 8 16a8 8 0 0 1-16 0z" fill="#fff"/>
+    <path d="M94 88l8-18h22l8 18v58H94z" fill="#fff" stroke="#b9cfd9" stroke-width="2"/><path d="M94 106h38v40H94z" fill="#2c7fc0"/><path d="M102 62h22v10h-22z" fill="#2c7fc0"/><path d="M105 122q0-10 8-16 8 6 8 16a8 8 0 0 1-16 0z" fill="#fff"/>
+  </g>
+  <g data-word="creme-fraiche">
+    <path d="M156 100h66l-6 46h-54z" fill="#fff" stroke="#b9cfd9" stroke-width="2"/><path d="M150 90h78v12h-78z" fill="#e58fb0"/><path d="M168 124q4-14 18-14 14 2 12 14 14 0 10 10h-40q-10-4 0-10z" fill="#f7e9c8"/>
+  </g>
+  <g data-word="yaourt">
+    <path d="M248 112h34l-4 34h-26zM288 112h34l-4 34h-26z" fill="#fff" stroke="#b9cfd9" stroke-width="2"/><path d="M244 104h42v9h-42zM284 104h42v9h-42z" fill="#8a6fb0"/><circle cx="265" cy="129" r="8" fill="#e0303a"/><circle cx="305" cy="129" r="8" fill="#3f5fa8"/>
+    <path d="M268 78h34l-4 27h-26z" fill="#fff" stroke="#b9cfd9" stroke-width="2"/><path d="M264 70h42v9h-42z" fill="#8a6fb0"/><circle cx="285" cy="92" r="7" fill="#f0913a"/>
+  </g>
+  <g data-word="oeufs">
+    <path d="M348 116q0-22 11-22t11 22zM372 116q0-22 11-22t11 22zM396 116q0-22 11-22t11 22zM420 116q0-22 11-22t11 22z" fill="#e3b088"/><path d="M354 104q1-6 4-7M378 104q1-6 4-7M402 104q1-6 4-7M426 104q1-6 4-7" fill="none" stroke="#f7dcc4" stroke-width="3" stroke-linecap="round"/>
+    <path d="M340 114h110l-6 32H346z" fill="#8f9a8a"/><path d="M348 114q11 16 22 0 11 16 22 0 11 16 22 0 11 16 22 0" fill="none" stroke="#737d6e" stroke-width="4"/>
+  </g>
+
+  <g data-word="beurre">
+    <path d="M40 220h88v30H40z" fill="#ffe27a"/><path d="M40 220l12-14h88l-12 14z" fill="#fff0b0"/><path d="M128 220l12-14v30l-12 14z" fill="#e6bf4a"/><path d="M40 220h44v30H40z" fill="#d6e4ee"/><path d="M40 220l12-14h44l-12 14z" fill="#eef4f8"/><path d="M50 235h24" stroke="#2c5aa0" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g data-word="camembert">
+    <path d="M160 222a42 12 0 0 1 84 0v16a42 12 0 0 1-84 0z" fill="#e8dcc0"/><ellipse cx="202" cy="222" rx="42" ry="12" fill="#fffdf4"/><path d="M202 222l40-6q4 6-2 12z" fill="#f4d98a"/><path d="M202 222l38 6v16l-38-6z" fill="#f7e2a0"/><path d="M176 220h10M190 215h8" stroke="#e2dac6" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g data-word="comte">
+    <path d="M264 250l8-54 78 26v28z" fill="#f2c456"/><path d="M272 196l78 26-4-12-62-22z" fill="#c98d3c"/><path d="M264 250l8-54 12 4-8 50z" fill="#b47a30"/><circle cx="300" cy="228" r="4" fill="#dba63a"/><circle cx="322" cy="238" r="3" fill="#dba63a"/><circle cx="296" cy="242" r="3" fill="#dba63a"/>
+  </g>
+  <g data-word="roquefort">
+    <path d="M370 250v-40l72-10v50z" fill="#f7f3e2"/><path d="M370 210l30-16 42 6z" fill="#fffdf4"/><path d="M382 222q6 4 12-2M402 236q8 4 12-4M424 218q6 6 12 0M384 240h8M426 238q4-6 10-2M408 214l6 4" fill="none" stroke="#3f7f8f" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

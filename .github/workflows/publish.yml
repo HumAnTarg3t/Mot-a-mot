@@ -1,0 +1,62 @@
+name: Test and publish
+
+# Every push to main is checked. Only when everything is right, the page is updated.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# A newer push waits for the one before it, so that a page is never half published.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  test:
+    name: Test and build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci
+      - name: Look for known security holes in what the page uses
+        run: npm audit --omit=dev --audit-level=high
+      - name: Check the types
+        run: npm run typecheck
+      - name: Run the tests
+        run: npm test
+      - name: Build the page
+        run: npm run build
+      - name: Keep the page for publishing
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  publish:
+    name: Publish on GitHub Pages
+    needs: test
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
+      - name: Check that the page answers
+        run: curl --fail --silent --show-error --output /dev/null --retry 5 --retry-all-errors "$PAGE"
+        env:
+          PAGE: ${{ steps.deployment.outputs.page_url }}

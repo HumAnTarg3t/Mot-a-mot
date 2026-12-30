@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320">
+  <!-- Panelled wall and oak floor -->
+  <rect width="480" height="256" fill="#2f6f62"/>
+  <path d="M112 22h154v116H112zM290 22h176v116H290zM112 156h154v84H112zM290 156h176v84H290z" fill="none" stroke="#43867a" stroke-width="3"/>
+  <rect y="246" width="480" height="10" fill="#245a4f"/>
+  <rect y="256" width="480" height="64" fill="#c98f52"/>
+  <path d="M0 272h480M0 291h480M60 256v16M210 256v16M360 256v16M130 272v19M290 272v19M430 272v19M40 291v29M220 291v29M380 291v29" stroke="#b1773e" stroke-width="2"/>
+
+  <!-- Side table and TV stand (background) -->
+  <path d="M292 218l-3 46M314 218l3 46" stroke="#5f3b20" stroke-width="5" stroke-linecap="round"/>
+  <rect x="283" y="212" width="40" height="7" rx="3" fill="#8a5a34"/>
+  <path d="M340 254v12M412 254v12" stroke="#5f3b20" stroke-width="6" stroke-linecap="round"/>
+  <rect x="330" y="216" width="92" height="40" rx="3" fill="#8a5a34"/>
+  <path d="M376 220v32" stroke="#5f3b20" stroke-width="2"/>
+  <path d="M368 233v8M384 233v8" stroke="#d9a441" stroke-width="3" stroke-linecap="round"/>
+
+  <g data-word="bibliotheque">
+    <rect x="12" y="52" width="84" height="214" rx="2" fill="#7a4d2b"/>
+    <path d="M19 59h70v42H19zM19 108h70v42H19zM19 157h70v42H19zM19 206h70v52H19z" fill="#4f301a"/>
+    <path d="M22 69h8v32h-8zM48 65h9v36h-9zM73 72h7v29h-7zM30 118h10v32H30zM62 122h8v28h-8zM22 167h9v32h-9zM52 171h11v28H52zM40 216h12v42H40z" fill="#d9654b"/>
+    <path d="M31 65h7v36h-7zM58 70h8v31h-8zM21 115h8v35h-8zM71 114h9v36h-9zM32 172h8v27h-8zM64 165h8v34h-8zM22 220h9v38h-9z" fill="#ecc25b"/>
+    <path d="M39 71h8v30h-8zM81 66h6v35h-6zM41 121h7v29h-7zM81 119h6v31h-6zM41 166h10v33H41zM73 172h8v27h-8zM32 214h7v44h-7z" fill="#7fb8c9"/>
+    <circle cx="70" cy="244" r="14" fill="#efe4cc"/>
+    <path d="M58 237q12 8 24 0M56 246q14 8 28 0" fill="none" stroke="#cbb98f" stroke-width="2"/>
+  </g>
+
+  <g data-word="tableau">
+    <rect x="134" y="36" width="112" height="84" rx="2" fill="#d9a441"/>
+    <rect x="139" y="41" width="102" height="74" fill="#b57f27"/>
+    <rect x="144" y="46" width="92" height="64" fill="#f7d9b0"/>
+    <circle cx="208" cy="66" r="9" fill="#e4674a"/>
+    <path d="M144 88q24-22 46-6t46-8v36h-92z" fill="#7a9cc0"/>
+    <path d="M144 98q30-12 52 0t40-4v16h-92z" fill="#41658f"/>
+    <path d="M176 100h20l-4 5h-12zM185 99V80l10 17z" fill="#fffaf0"/>
+  </g>
+
+  <g data-word="tapis">
+    <path d="M124 276h204l24 32H100z" fill="#a83a3a"/>
+    <path d="M132 281h188l15 22H117z" fill="none" stroke="#f1d9a7" stroke-width="3"/>
+    <path d="M226 284l22 8-22 8-22-8zM168 285l17 7-17 7-17-7zM284 285l17 7-17 7-17-7z" fill="#f1d9a7"/>
+  </g>
+
+  <g data-word="canape">
+    <path d="M124 256v14M256 256v14" stroke="#5f3b20" stroke-width="7" stroke-linecap="round"/>
+    <rect x="116" y="166" width="148" height="76" rx="16" fill="#e2a63c"/>
+    <path d="M190 172v48" stroke="#c98c25" stroke-width="3"/>
+    <rect x="120" y="214" width="140" height="28" rx="8" fill="#f0bb57"/>
+    <path d="M190 216v24" stroke="#d99d33" stroke-width="3"/>
+    <rect x="112" y="238" width="156" height="21" rx="5" fill="#c98c25"/>
+    <rect x="102" y="194" width="28" height="66" rx="12" fill="#eab04a"/>
+    <rect x="250" y="194" width="28" height="66" rx="12" fill="#eab04a"/>
+  </g>
+
+  <g data-word="chat">
+    <path d="M240 208q14-2 10-18" fill="none" stroke="#24252d" stroke-width="7" stroke-linecap="round"/>
+    <path d="M206 216q-4-34 16-38 22 2 22 38z" fill="#24252d"/>
+    <path d="M206 154l8 7h12l8-7 1 16a15 13 0 0 1-30 0z" fill="#24252d"/>
+    <circle cx="214" cy="170" r="2.6" fill="#f6d96b"/>
+    <circle cx="226" cy="170" r="2.6" fill="#f6d96b"/>
+    <path d="M218 175h4l-2 3z" fill="#e58f8f"/>
+    <path d="M214 214v-12M226 214v-12" stroke="#3b3d48" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <g data-word="lampe">
+    <path d="M303 178v18" stroke="#d9a441" stroke-width="5"/>
+    <path d="M303 188q15 6 9 24h-18q-6-18 9-24z" fill="#d9654b"/>
+    <path d="M291 142h24l11 38h-46z" fill="#fbe9b7"/>
+    <path d="M308 142h7l11 38h-12z" fill="#f0d58c"/>
+  </g>
+
+  <g data-word="television">
+    <path d="M362 208h28l5 9h-38z" fill="#1d2126"/>
+    <rect x="332" y="150" width="88" height="59" rx="4" fill="#1d2126"/>
+    <rect x="337" y="155" width="78" height="48" rx="2" fill="#41658f"/>
+    <path d="M337 189q22-16 40-4t38-6v22a2 2 0 0 1-2 2h-74a2 2 0 0 1-2-2z" fill="#6fae7a"/>
+    <circle cx="396" cy="169" r="6" fill="#fbe9b7"/>
+  </g>
+
+  <g data-word="plante">
+    <path d="M450 226q-2-40 0-66" fill="none" stroke="#3f7d3c" stroke-width="4"/>
+    <path d="M450 214q-26-4-24-32 24 4 24 32zM450 206q24-6 22-34-22 6-22 34zM450 182q-24-6-20-34 22 8 20 34zM450 176q20-8 16-34-18 8-16 34zM450 162q-12-16 0-32 12 16 0 32z" fill="#8cc265"/>
+    <path d="M430 224h40l-6 44h-28z" fill="#efe4cc"/>
+    <path d="M458 224h12l-6 44h-9z" fill="#d9c9a8"/>
+    <rect x="427" y="219" width="46" height="9" rx="3" fill="#fbf3df"/>
+  </g>
+</svg>
